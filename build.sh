@@ -1,6 +1,6 @@
 #!/bin/bash
 # Uso: ./build.sh <episodio>   -> videos/<episodio>.mp4 (1080x1920, 30 fps, con sonido)
-set -e; R="$(cd "$(dirname "$0")" && pwd)"; cd "$R/episodes/$1"
+set -e; R="$(cd "$(dirname "$0")" && pwd)"; mkdir -p "$R/videos"; cd "$R/episodes/$1"
 python3 audio.py; rm -f seg*.mp4
 N=$(python3 -c "import json;print(int(json.load(open('vo/t.json'))['total']*30))"); M=$((N/2))
 python3 "$R/engine/render.py" 0 $M & p=$!; python3 "$R/engine/render.py" $M $N; wait $p
