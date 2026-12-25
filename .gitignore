@@ -1,0 +1,8 @@
+.cache/
+__pycache__/
+episodes/*/*.png
+episodes/*/*.mp4
+episodes/*/*.wav
+episodes/*/*.m4a
+episodes/*/vo/*.wav
+episodes/*/l.txt
