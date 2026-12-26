@@ -6,6 +6,13 @@
 | 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
 | 2026-12-26 | antes-del-puente | estilo NUEVO. TikTok: enviado hacia las 11:20 (Lima), la herramienta confirmó sin id. YouTube: omitido (la subida de hoy ya se usó con la serie de Carancas) | comienzo: rostro de la protagonista con miedo y el peligro a su lado en el primer fotograma, primera frase con lo que debe hacer y su límite | pendiente (mirar tras 24 h: segundos 1, 3, 5 y 10) |
 
+## Plan del 26 dic al 1 ene (objetivo semanal del dueño: hoja «Цель» de la tabla privada)
+- 26 dic, noche: segundo giro entre los segundos 35 y 39.
+- 27 y 28 dic: conservar lo que funcionó según «Выводы»; un solo cambio nuevo por vídeo.
+- Desde el 29 dic: el vídeo de la mañana continúa o repite la fórmula del mejor episodio del estilo nuevo con al menos 24 h (mismo tipo de conflicto, historia que se entiende sola); el de la noche prueba una idea distinta.
+- Título y texto: intriga clara y una pregunta que se responda con una palabra o contando un detalle. Lo que promete el texto tiene que ocurrir en el vídeo.
+- El objetivo no justifica bajar la revisión, publicar de más, engañar en el texto ni pagar promoción.
+
 ## Diagnóstico del 26 dic (mediodía): qué corregir ahora
 - Mayor pérdida: los primeros 5 segundos. Corrección ya aplicada en antes-del-puente (rostro y peligro en el primer fotograma, plano nuevo hacia el segundo 1,2). Mantenerla en todos los vídeos; se mide a las 24 h.
 - Segunda pérdida: en los cuatro episodios que funcionaron, la gente vuelve a irse a partir del segundo 40. PRÓXIMA PRUEBA (vídeo de la noche del 26 dic, único cambio principal): segundo giro fuerte entre los segundos 35 y 39, con una imagen nueva, y otra pregunta abierta después.
