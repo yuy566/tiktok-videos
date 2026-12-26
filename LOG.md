@@ -6,6 +6,12 @@
 | 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
 | 2026-12-26 | antes-del-puente | estilo NUEVO. TikTok: enviado hacia las 11:20 (Lima), la herramienta confirmó sin id. YouTube: omitido (la subida de hoy ya se usó con la serie de Carancas) | comienzo: rostro de la protagonista con miedo y el peligro a su lado en el primer fotograma, primera frase con lo que debe hacer y su límite | pendiente (mirar tras 24 h: segundos 1, 3, 5 y 10) |
 
+## Diagnóstico del 26 dic (mediodía): qué corregir ahora
+- Mayor pérdida: los primeros 5 segundos. Corrección ya aplicada en antes-del-puente (rostro y peligro en el primer fotograma, plano nuevo hacia el segundo 1,2). Mantenerla en todos los vídeos; se mide a las 24 h.
+- Segunda pérdida: en los cuatro episodios que funcionaron, la gente vuelve a irse a partir del segundo 40. PRÓXIMA PRUEBA (vídeo de la noche del 26 dic, único cambio principal): segundo giro fuerte entre los segundos 35 y 39, con una imagen nueva, y otra pregunta abierta después.
+- Tema: alguien cercano no es quien parece. No saltar a otros géneros. Personajes, lugar e historia nuevos.
+- Cada vídeo se entiende solo; nada de «final» ni «parte» en el texto.
+
 ## Lección confirmada en parte (26 dic): los primeros 5 segundos
 - El plato de más pierde a la gran mayoría antes del segundo 5; los episodios que funcionaron conservan a más de la mitad. La diferencia ocurre al principio, no en el desarrollo.
 - Diferencia visible: el episodio bueno abre con el ROSTRO de la protagonista en primer plano, emoción fuerte y algo que va a perder con hora límite («a las siete…»). El plato de más abre con un plato de sopa y la protagonista no aparece hasta el segundo 6. Es la explicación más probable, no una prueba.
