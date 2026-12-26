@@ -3,13 +3,15 @@
 | Fecha | Episodio | Estado | Cambio probado | Conclusión |
 |---|---|---|---|---|
 | 2026-12-25 | el-plato-de-mas | publicado hacia las 11:37 (Lima) | historia nueva, voz de niña, giro emotivo | pendiente |
+| 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
 
 ## Lección provisional (25 dic, tarde): el comienzo
 - El plato de más retiene mucho menos que la serie anterior: la mayoría se va en los primeros 10 segundos. Son pocas horas y pocas visualizaciones, así que es una pista, no una prueba.
 - Hipótesis: el primer plano (servir sopa) es tranquilo, no hay peligro para la narradora y la acción empieza en el segundo 18.
-- PRUEBA para el próximo episodio (único cambio principal; vale aunque el vídeo tenga menos de 24 h): amenaza directa a la narradora en la primera frase y visible en el primer fotograma; algo nuevo cada 2 o 3 segundos; el primer giro antes del segundo 10; sin frases de presentación.
+- PRUEBA (hecha en la-mano-bajo-mi-cama) (único cambio principal; vale aunque el vídeo tenga menos de 24 h): amenaza directa a la narradora en la primera frase y visible en el primer fotograma; algo nuevo cada 2 o 3 segundos; el primer giro antes del segundo 10; sin frases de presentación.
 - Mantener la voz GIRL, la duración y el estilo, para saber si el cambio fue el comienzo.
 
 ## Ideas
+- Continuación de La mano bajo mi cama (si funciona): Nina abre o no abre según lo que voten los comentarios; quién es la sombra que imita voces.
 - Continuación de El plato de más: Leo confiesa que la ha visto todo el año y calló, porque si mamá se entera, Luna desaparece. Al final aparecen en la harina otras huellas, de adulto. (Hacerla si el primero funciona.)
 - Tercera: de quién son esas huellas y la otra silla vacía.

@@ -23,3 +23,8 @@ Público: hispanohablantes de Latinoamérica, mayoría mujeres de 18 a 34 años.
 ## Personajes
 - El plato de más: Luna (pelirroja, vestido amarillo), Leo (rizos, camiseta verde), mamá (moño, delantal).
 - La copia eres tú: niña de sudadera azul con estrella y mamá rubia. No se publicó: al dueño de la cuenta no le interesó publicarla. No publicar ese vídeo.
+- La mano bajo mi cama: Nina (dos trenzas, pijama menta con nubes), su monstruo (peludo morado, orejas caídas, pulsera de cuentas), la sombra que imita voces, papá (barba).
+
+## Notas técnicas
+- YouTube por Windsor (plan actual): 1 subida al día para todo el equipo.
+- Las escenas nuevas (camas, puertas, monstruo, manos) están en `episodes/la-mano-bajo-mi-cama/scenes.py`. No reutilizar la misma historia ni recolorear.
