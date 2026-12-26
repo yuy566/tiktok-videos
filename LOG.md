@@ -5,6 +5,15 @@
 | 2026-12-25 | el-plato-de-mas | publicado hacia las 11:37 (Lima) | historia nueva, voz de niña, giro emotivo | pendiente |
 | 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
 
+## Lección confirmada en parte (26 dic): los primeros 5 segundos
+- El plato de más pierde a la gran mayoría antes del segundo 5; los episodios que funcionaron conservan a más de la mitad. La diferencia ocurre al principio, no en el desarrollo.
+- Diferencia visible: el episodio bueno abre con el ROSTRO de la protagonista en primer plano, emoción fuerte y algo que va a perder con hora límite («a las siete…»). El plato de más abre con un plato de sopa y la protagonista no aparece hasta el segundo 6. Es la explicación más probable, no una prueba.
+- REGLA para el próximo vídeo (un solo cambio principal): primer fotograma = rostro grande de la protagonista con miedo o urgencia, y el peligro ya visible detrás o junto a ella. Primera frase de 6 a 9 palabras: qué va a perder y cuándo. Segunda composición antes de 1,3 s; nueva información en los segundos 1, 3 y 5; giro antes del 8.
+- No abrir con fecha, calendario, reloj, objeto ni pasillo vacío (el ejemplo del kit abre con un calendario: no copiar esa apertura).
+- Tema que mejor funcionó: la familia y la desconfianza (mamá no es quien parece). Usarlo con historias y personajes nuevos.
+- la-mano-bajo-mi-cama: la herramienta confirmó el envío, pero 14 h después NO aparece en la lista de vídeos de la cuenta. No reenviar sin que el dueño lo pida.
+- Tras publicar: esperar 10 minutos y mirar si el vídeo aparece en los datos; si no aparece, avisar al dueño de que no está confirmado. No reenviar.
+
 ## Cambio de estilo (26 dic)
 - Por decisión del dueño, todos los vídeos nuevos usan el motor nuevo (ver GUIDE.md). Al comparar cifras, separar el estilo anterior del nuevo: cambian a la vez imagen, voz y ritmo.
 
