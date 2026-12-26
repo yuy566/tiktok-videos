@@ -1,0 +1,107 @@
+{
+  "perro_humano": {
+    "title": "Mi perro se cree humano 😂",
+    "scenes": [
+      {
+        "clip": "4838262",
+        "start": 2,
+        "text": "Mi perro se cree humano. Todas las mañanas se baña solito... con gorrito y todo."
+      },
+      {
+        "clip": "4772983",
+        "start": 0,
+        "text": "Después se lava los dientes. Mejor que yo, la verdad."
+      },
+      {
+        "clip": "7515918",
+        "start": 1,
+        "text": "Se pone su camisa de la suerte y sus gafas de sol."
+      },
+      {
+        "clip": "27644782",
+        "start": 5,
+        "text": "Y se va a trabajar. ¡En mi carro!"
+      },
+      {
+        "clip": "4838317",
+        "start": 2,
+        "text": "¿Y su trabajo? Besos gratis. ¡Y gana más que yo!"
+      },
+      {
+        "clip": "7515910",
+        "start": 1,
+        "text": "¿Tu mascota también se cree humana? Escríbelo en los comentarios."
+      }
+    ]
+  },
+  "gato_jefe": {
+    "title": "El verdadero jefe de la casa 🐱",
+    "scenes": [
+      {
+        "clip": "20493517",
+        "start": 0,
+        "text": "Este es Michi. Y está decepcionado de ti."
+      },
+      {
+        "clip": "27895556",
+        "start": 0,
+        "text": "Tiene un plato de agua carísimo... pero solo toma del caño."
+      },
+      {
+        "clip": "26508236",
+        "start": 0,
+        "text": "Persigue un puntito rojo que nunca ha atrapado. Nunca. Y no se rinde."
+      },
+      {
+        "clip": "15769301",
+        "start": 0,
+        "text": "Le compraste una cama de lujo. Él prefiere la caja."
+      },
+      {
+        "clip": "19224529",
+        "start": 0,
+        "text": "Y a las tres de la mañana toca la ventana para entrar... y salir... y entrar otra vez."
+      },
+      {
+        "clip": "18867423",
+        "start": 1,
+        "text": "Y aun así, él es el jefe de la casa. ¿Tu gato también manda en casa?"
+      }
+    ]
+  },
+  "amigos_raros": {
+    "title": "El Uber más barato del pueblo 🐓🐶",
+    "scenes": [
+      {
+        "clip": "18432556",
+        "start": 0,
+        "text": "Este perrito encontró el Uber más barato del pueblo. Un gallo."
+      },
+      {
+        "clip": "18432556",
+        "start": 9,
+        "text": "Sin tarifa, sin propina... y con vista al atardecer."
+      },
+      {
+        "clip": "18432736",
+        "start": 0,
+        "text": "Pero cuando el gallo está ocupado, le toca el transporte lento."
+      },
+      {
+        "clip": "19766484",
+        "start": 1,
+        "text": "Estos dos ya ni caminan. Tienen chofer y todo."
+      },
+      {
+        "clip": "37570629",
+        "start": 0,
+        "text": "Y estos se vistieron de gala para salir... pero nadie los invitó."
+      },
+      {
+        "clip": "6864596",
+        "start": 3,
+        "text": "¿Cuál es tu favorito? Te leo en los comentarios."
+      }
+    ]
+  }
+}
