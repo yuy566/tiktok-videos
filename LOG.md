@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | 2026-12-25 | el-plato-de-mas | publicado hacia las 11:37 (Lima) | historia nueva, voz de niña, giro emotivo | pendiente |
 | 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
+| 2026-12-26 | antes-del-puente | estilo NUEVO. TikTok: enviado hacia las 11:20 (Lima), la herramienta confirmó sin id. YouTube: omitido (la subida de hoy ya se usó con la serie de Carancas) | comienzo: rostro de la protagonista con miedo y el peligro a su lado en el primer fotograma, primera frase con lo que debe hacer y su límite | pendiente (mirar tras 24 h: segundos 1, 3, 5 y 10) |
 
 ## Lección confirmada en parte (26 dic): los primeros 5 segundos
 - El plato de más pierde a la gran mayoría antes del segundo 5; los episodios que funcionaron conservan a más de la mitad. La diferencia ocurre al principio, no en el desarrollo.
@@ -26,3 +27,10 @@
 ## Ideas
 - Continuación de El plato de más: Leo confiesa que la ha visto todo el año y calló, porque si mamá se entera, Luna desaparece. Al final aparecen en la harina otras huellas, de adulto. (Hacerla si el primero funciona.)
 - Tercera: de quién son esas huellas y la otra silla vacía.
+
+## antes-del-puente (26 dic): notas
+- Historia: Abril viaja de noche con su mamá y recibe un mensaje de mamá desde la gasolinera. Lugares: auto, carretera, gasolinera, prado con luciérnagas, puente. No repetir.
+- Revisado: cada frase con coincidencia 1.00, la mezcla final se volvió a transcribir, fotogramas de todos los planos, 73,4 s, 1080x1920, -14 LUFS. No se escuchó de oído la entonación.
+- Pista para comentarios: el arete cambia de lado entre las dos mamás (en la serie que mejor funcionó, los detalles que se pueden contar dieron muchos comentarios; es una pista, no una prueba).
+- Posible continuación si funciona: cuál de las dos era la verdadera.
+- Técnica: la voz ocupa unos 6 GB; no renderizar ni previsualizar mientras se graba, porque el sistema la mata por falta de memoria. Guardar cada frase para poder reanudar. El episodio cifrado incluye tighten.py (recorta silencios) y un limitador en build.sh.
