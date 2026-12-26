@@ -11,7 +11,7 @@
 - REGLA para el próximo vídeo (un solo cambio principal): primer fotograma = rostro grande de la protagonista con miedo o urgencia, y el peligro ya visible detrás o junto a ella. Primera frase de 6 a 9 palabras: qué va a perder y cuándo. Segunda composición antes de 1,3 s; nueva información en los segundos 1, 3 y 5; giro antes del 8.
 - No abrir con fecha, calendario, reloj, objeto ni pasillo vacío (el ejemplo del kit abre con un calendario: no copiar esa apertura).
 - Tema que mejor funcionó: la familia y la desconfianza (mamá no es quien parece). Usarlo con historias y personajes nuevos.
-- la-mano-bajo-mi-cama: la herramienta confirmó el envío, pero 14 h después NO aparece en la lista de vídeos de la cuenta. No reenviar sin que el dueño lo pida.
+- la-mano-bajo-mi-cama: se publicó y el dueño la borró porque no le gustaron el dibujo ni la voz (estilo anterior). No volver a publicarla ni continuar esa historia. No sacar conclusiones de su comienzo.
 - Tras publicar: esperar 10 minutos y mirar si el vídeo aparece en los datos; si no aparece, avisar al dueño de que no está confirmado. No reenviar.
 
 ## Cambio de estilo (26 dic)
@@ -24,6 +24,5 @@
 - (Sustituido el 26 dic: voz y estilo ahora son los del motor nuevo.)
 
 ## Ideas
-- Continuación de La mano bajo mi cama (si funciona): Nina abre o no abre según lo que voten los comentarios; quién es la sombra que imita voces.
 - Continuación de El plato de más: Leo confiesa que la ha visto todo el año y calló, porque si mamá se entera, Luna desaparece. Al final aparecen en la harina otras huellas, de adulto. (Hacerla si el primero funciona.)
 - Tercera: de quién son esas huellas y la otra silla vacía.
