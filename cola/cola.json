@@ -1,1 +1,16 @@
-{"nota": "Cola de publicación. La tarea de producción añade vídeos con estado 'listo'; la tarea de publicación los publica en su hora y cambia el estado.", "videos": []}
+{
+ "nota": "Cola de publicación. La tarea de producción añade vídeos con estado 'listo'; la tarea de publicación los publica en su hora y cambia el estado.",
+ "videos": [
+  {
+   "slug": "quien-toca",
+   "fecha": "2026-12-27",
+   "hora": "11:42",
+   "tiktok": true,
+   "youtube": true,
+   "caption": "A las 3 de la mañana, mamá tocó la puerta… pero otra mamá, con la misma voz, le susurró desde arriba que no abriera 😨 ¿A cuál le abrirías tú? ¿Quién llega primero? 🥇🥈🥉 #historiasdeterror #terror #animacion #creepy",
+   "titulo_youtube": "Dos mamás con la misma voz: una toca la puerta y la otra baja la escalera 😨",
+   "descripcion_youtube": "A las tres de la mañana alguien toca la puerta de Tomás con la voz de su mamá… pero desde arriba otra voz idéntica le dice que no abra. ¿A cuál le abrirías tú? #shorts #historiasanimadas #terror",
+   "estado": "listo"
+  }
+ ]
+}
