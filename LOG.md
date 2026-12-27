@@ -57,3 +57,8 @@
 - Posible continuación si funciona: de quién es la tercera sombra y cómo sale Simón de la pared.
 - Sobre los vídeos anteriores: antes-del-puente todavía no cumple 24 h, sin conclusiones. El plato de más sigue confirmando la pérdida en los primeros 5 segundos.
 - Técnica: grabar la voz sin renderizar nada a la vez (el sistema la mató una vez por memoria; se retomó con las frases guardadas). «Pulga» en medio de una frase salía mal: ponerlo solo al final. La criatura se ilumina en azul frío. Archivos nuevos del episodio: cabin.py, boys.py.
+
+## Cambio de motor (27 dic)
+- Por decisión del dueño, desde el 27 dic todos los vídeos nuevos usan kit2 (ver GUIDE.md): fondos y personajes dibujados con IA, personajes «vivos», narradora de ElevenLabs. Al comparar cifras, separar este estilo de los anteriores.
+- Ritmo: hasta el lunes 28 dic, 1 vídeo al día (el mismo en TikTok y YouTube); desde el martes 29, 2 en TikTok y 1 en YouTube. Cada día a horas distintas para comparar qué hora da más vistas: la hora de cada publicación queda en cola/cola.json.
+- La tarea antigua de las 10:12 y 19:12 (motor del 26 dic, Chatterbox) está en pausa.

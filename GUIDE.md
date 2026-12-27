@@ -1,10 +1,10 @@
 # Historias animadas de @sirpopetik
 
-Desde el 26 de diciembre de 2026 los vídeos se hacen con un motor nuevo (casa en 3D, personajes de contorno grueso, narradora). El motor y las fuentes están cifrados en `cifrado/`; la guía completa está dentro (`privado/kit/GUIA.md`).
+Desde el 27 de diciembre de 2026 los vídeos se hacen con el motor kit2 (fondos y personajes dibujados con IA, personajes «vivos», narradora de ElevenLabs). Está cifrado en `cifrado/kit2.enc`; la guía completa está dentro (`privado/kit2/GUIA.md`). El motor del 26 dic (`privado/kit`, Chatterbox) ya no se usa.
 
-1. `KIT_KEY=... ./setup.sh` abre el motor e instala todo.
-2. Leer `privado/kit/GUIA.md`.
-3. Al terminar: `KIT_KEY=... ./privado.sh cerrar`, mp4 a `videos/`, actualizar `LOG.md`.
+1. `KIT_KEY=... ./setup2.sh` abre el motor e instala todo.
+2. Leer `privado/kit2/GUIA.md`.
+3. Al terminar: `KIT_KEY=... ./privado.sh cerrar`, mp4 a `videos/`, entrada en `cola/cola.json`, actualizar `LOG.md`.
 
 Las carpetas `engine/` y `episodes/` son del estilo anterior: ya no se usan. No publicar `la-copia-eres-tu`.
 
