@@ -6,6 +6,7 @@
 | 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
 | 2026-12-26 | antes-del-puente | estilo NUEVO. TikTok: enviado hacia las 11:20 (Lima), la herramienta confirmó sin id. YouTube: omitido (la subida de hoy ya se usó con la serie de Carancas) | comienzo: rostro de la protagonista con miedo y el peligro a su lado en el primer fotograma, primera frase con lo que debe hacer y su límite | pendiente (mirar tras 24 h: segundos 1, 3, 5 y 10) |
 | 2026-12-26 | la-sombra-de-simon | estilo NUEVO. TikTok: publicado a las 19:50 (Lima), confirmado: ya aparece en los datos. YouTube: no toca (solo el vídeo de la mañana) | segundo giro fuerte en los segundos 34-38 (la sombra es el hermano; ¿quién está en la silla?), con imagen nueva y otra pregunta abierta después | pendiente (mirar tras 24 h: segundos 35, 40, 45 y 50; y también 1, 3 y 5) |
+| 2026-12-27 | quien-toca | estilo kit2 (fondos IA, títeres, voz ElevenLabs Kate). En cola: 27 dic 11:42 (Lima), TikTok y YouTube | anuncio de la próxima historia en los últimos 3 segundos (37,3-40,3 s: «MAÑANA: Tomás abre la puerta», con golpes en la puerta) | pendiente (mirar tras 24 h: retención en los segundos 35-40, visitas al perfil y seguidores; también 1, 3 y 5) |
 
 ## Plan del 26 dic al 1 ene (objetivo semanal del dueño: hoja «Цель» de la tabla privada)
 - 26 dic, noche: segundo giro entre los segundos 35 y 39.
@@ -62,3 +63,11 @@
 - Por decisión del dueño, desde el 27 dic todos los vídeos nuevos usan kit2 (ver GUIDE.md): fondos y personajes dibujados con IA, personajes «vivos», narradora de ElevenLabs. Al comparar cifras, separar este estilo de los anteriores.
 - Ritmo: hasta el lunes 28 dic, 1 vídeo al día (el mismo en TikTok y YouTube); desde el martes 29, 2 en TikTok y 1 en YouTube. Cada día a horas distintas para comparar qué hora da más vistas: la hora de cada publicación queda en cola/cola.json.
 - La tarea antigua de las 10:12 y 19:12 (motor del 26 dic, Chatterbox) está en pausa.
+
+## quien-toca (27 dic): notas
+- Primer vídeo con kit2. Historia: a las 3 a. m. «mamá» toca la puerta de Tomás; desde el cuarto de arriba otra voz igual le dice que no abra; la de arriba baja la escalera. Pregunta final: «¿A cuál le abrirías tú?» (se responde con una palabra). Lugares: entrada de la casa, puerta con vidrio esmerilado, escalera. Personajes: Tomás y su gato.
+- Corrección probada (única nueva, hoja «Выводы»): anunciar la próxima historia dentro del vídeo, en los últimos 3 segundos (37,3-40,3 s).
+- Se conserva: rostro asustado y la silueta en la puerta en el primer fotograma; plano nuevo en 1,2 s; giro visible en 6,6 s (el gato bufa hacia la escalera, antes de que la voz lo diga en 8,5 s); plano nuevo cada 2-4 s.
+- Compromiso: el vídeo del 28 dic (18:42) debe ser «Tomás abre la puerta», que se entienda solo, en la misma casa (fondos guardados en kit2).
+- Revisado: 85/85 palabras en la voz elegida, mezcla final transcrita otra vez (todas las frases), fotogramas de todos los planos y hoja del mp4, 40,3 s, 1080x1920, -14 LUFS, pico -2,6 dBTP. La entonación no se escuchó de oído.
+- Técnica: Raphael gratis dio 6 créditos hoy (3 fondos). Whisper de Hugging Face puede limitar la descarga: si alinear.py falla, repetir. El limitador de la mezcla dejaba picos de +3 dBTP tras AAC: se pasa alimiter + loudnorm al final.
