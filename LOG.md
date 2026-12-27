@@ -5,6 +5,7 @@
 | 2026-12-25 | el-plato-de-mas | publicado hacia las 11:37 (Lima) | historia nueva, voz de niña, giro emotivo | pendiente |
 | 2026-12-25 | la-mano-bajo-mi-cama | TikTok: enviado hacia las 19:25 (Lima), la herramienta confirmó sin id. YouTube: NO subido (límite diario de Windsor: 1 subida al día, ya usada; se reinicia a medianoche del Pacífico) | comienzo: amenaza directa a la narradora en la primera frase y el primer fotograma, primer giro en el segundo 8 | pendiente (mirar tras 24 h: retención en los segundos 3, 5 y 10) |
 | 2026-12-26 | antes-del-puente | estilo NUEVO. TikTok: enviado hacia las 11:20 (Lima), la herramienta confirmó sin id. YouTube: omitido (la subida de hoy ya se usó con la serie de Carancas) | comienzo: rostro de la protagonista con miedo y el peligro a su lado en el primer fotograma, primera frase con lo que debe hacer y su límite | pendiente (mirar tras 24 h: segundos 1, 3, 5 y 10) |
+| 2026-12-26 | la-sombra-de-simon | estilo NUEVO. TikTok: enviado hacia las 19:52 (Lima), la herramienta confirmó sin id. YouTube: no toca (solo el vídeo de la mañana) | segundo giro fuerte en los segundos 34-38 (la sombra es el hermano; ¿quién está en la silla?), con imagen nueva y otra pregunta abierta después | pendiente (mirar tras 24 h: segundos 35, 40, 45 y 50; y también 1, 3 y 5) |
 
 ## Plan del 26 dic al 1 ene (objetivo semanal del dueño: hoja «Цель» de la tabla privada)
 - 26 dic, noche: segundo giro entre los segundos 35 y 39.
@@ -47,3 +48,12 @@
 - Pista para comentarios: el arete cambia de lado entre las dos mamás (en la serie que mejor funcionó, los detalles que se pueden contar dieron muchos comentarios; es una pista, no una prueba).
 - Posible continuación si funciona: cuál de las dos era la verdadera.
 - Técnica: la voz ocupa unos 6 GB; no renderizar ni previsualizar mientras se graba, porque el sistema la mata por falta de memoria. Guardar cada frase para poder reanudar. El episodio cifrado incluye tighten.py (recorta silencios) y un limitador en build.sh.
+
+## la-sombra-de-simon (26 dic, noche): notas
+- Historia: Teo y su hermano Simón, noche de tormenta en una cabaña; la sombra de Simón se mueve sola. Lugares: cabaña de troncos por dentro y por fuera, bosque con lluvia. No repetir (sombras, conejo de sombra, vela, lámpara).
+- Se conserva la corrección del comienzo: rostro asustado y peligro detrás en el primer fotograma, plano nuevo hacia el segundo 1,2, primer giro en el segundo 5-6.
+- Revisado: cada frase con coincidencia 1.00, mezcla final transcrita otra vez, fotogramas de todos los planos y hoja del mp4, 72,5 s, 1080x1920, -14 LUFS. No se escuchó de oído la entonación.
+- Pista para comentarios: al final aparecen tres sombras en la pared y solo se explican dos.
+- Posible continuación si funciona: de quién es la tercera sombra y cómo sale Simón de la pared.
+- Sobre los vídeos anteriores: antes-del-puente todavía no cumple 24 h, sin conclusiones. El plato de más sigue confirmando la pérdida en los primeros 5 segundos.
+- Técnica: grabar la voz sin renderizar nada a la vez (el sistema la mató una vez por memoria; se retomó con las frases guardadas). «Pulga» en medio de una frase salía mal: ponerlo solo al final. La criatura se ilumina en azul frío. Archivos nuevos del episodio: cabin.py, boys.py.
