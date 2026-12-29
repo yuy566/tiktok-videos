@@ -7,3 +7,5 @@ episodes/*/*.m4a
 episodes/*/vo/*.wav
 episodes/*/l.txt
 privado/
+# Local secrets written by `elevenlabs onboard`
+/.env
