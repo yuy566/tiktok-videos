@@ -1,0 +1,53 @@
+{
+ "piscina": [
+  [
+   0.15,
+   1.59,
+   "¿Este sitio te da miedo?"
+  ],
+  [
+   1.74,
+   3.51,
+   "Mejor vámonos, ¡al otro sitio!"
+  ],
+  [
+   3.96,
+   5.77,
+   "Hotel El Otro Sitio, en Chincha."
+  ]
+ ],
+ "karaoke": [
+  [
+   0.15,
+   2.12,
+   "Había una voz, detrás de la puerta."
+  ],
+  [
+   2.47,
+   3.56,
+   "¡Era el karaoke!"
+  ],
+  [
+   4.31,
+   6.11,
+   "Hotel El Otro Sitio, en Chincha."
+  ]
+ ],
+ "puerta": [
+  [
+   0.15,
+   1.92,
+   "No todas las puertas dan miedo."
+  ],
+  [
+   2.07,
+   3.84,
+   "Piscina, comida, y karaoke."
+  ],
+  [
+   4.19,
+   6.0,
+   "Hotel El Otro Sitio, en Chincha."
+  ]
+ ]
+}
