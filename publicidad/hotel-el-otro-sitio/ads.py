@@ -180,21 +180,21 @@ def cierre(c,t,e,y=585):
 def corte(c,t,q):
     if q<=t<q+.13:sc(c,(1,.96,.85,.75*(1-(t-q)/.13)));c.paint()
 def piscina(c,t):
-    L=R['piscina'];a,e=L[1][0],L[2][0]-.1;x1,x2=.78,a-.06;sw=a+.85
+    L=R['piscina'];a,e=L[1][0],L[2][0]-.1;x1,x2=.78,a-.06;sw=a+1.27
     if t<x1:p_miedo(c,t,t/x1)
     elif t<x2:p_palido(c,t,(t-x1)/(x2-x1))
     elif t<sw:p_manija(c,t,(t-x2)/(sw-x2),(t-x2-.3)/(sw-x2-.35))
     else:c.save();cam(c,1.1-.1*lin(sw,sw+.8,t),280,560);p_piscina(c,t,t-sw,-75*lin(e-.1,e+.35,t));c.restore()
     corte(c,t,sw);return e,(x1,x2,sw),[(.1,x1,'¿ESTE SITIO','w'),(x1,x2,'TE DA MIEDO?','r'),(x2,sw,'MEJOR VÁMONOS','w'),(sw,e,'¡AL OTRO SITIO!','y')],sw
 def karaoke(c,t):
-    L=R['karaoke'];a,e=L[1][0]-.08,L[2][0]-.1;x1=.95;x2=min(a-.55,1.75)
+    L=R['karaoke'];a,e=L[1][0]-.08,L[2][0]-.1;x1=1.38;x2=a-.6
     if t<x1:p_voz(c,t,t/x1)
     elif t<x2:p_escucha(c,t,(t-x1)/(x2-x1))
     elif t<a:p_manija(c,t,(t-x2)/(a-x2),(t-x2-.12)/(a-x2-.12),'#ff8ad6')
     else:c.save();cam(c,1.12-.12*lin(a,a+.7,t),285,480);p_karaoke(c,t,1);c.restore()
     corte(c,t,a);return e,(x1,x2,a),[(.1,x1,'HABÍA UNA VOZ','w'),(x1,a,'DETRÁS DE LA PUERTA','r'),(a,e,'¡ERA EL KARAOKE!','y')],a
 def puerta(c,t):
-    L=R['puerta'];a,e=L[1][0]-.08,L[2][0]-.1;x1=a-.42;b1,b2=a+.62,a+1.2
+    L=R['puerta'];a,e=L[1][0]-.08,L[2][0]-.1;x1=a-.42;b1,b2=a+.64,a+1.55
     if t<x1:
         p_corredor(c,t,t/x1);
         cara(c,122,588,.62,'chico',lx=.6,ly=-.3,op=1.08,m='open',ceja=-.9,side=-1)
@@ -219,7 +219,7 @@ def audio(n,V,out):
         X=np.fft.rfft(x);w=np.fft.rfftfreq(len(x),1/sr);return np.fft.irfft(X/(1+(w/q)**4),len(x))
     def add(x,t,g=1):
         i=max(0,int(t*sr));x=x[:max(0,N-i)];m[i:i+len(x)]+=x*g
-    turn=dict(piscina=L[1][0]+.85,karaoke=L[1][0]-.08,puerta=L[1][0]-.08)[n];card=L[2][0]-.1
+    turn=dict(piscina=L[1][0]+1.27,karaoke=L[1][0]-.08,puerta=L[1][0]-.08)[n];card=L[2][0]-.1
     x=tt(turn+.1);dr=sum(np.sin(2*np.pi*(f(k)+.2*np.sin(x*2))*x) for k in(33,34,45))*np.minimum(1,x*8)*np.minimum(1,(turn+.1-x)*8);add(dr,0,.05)
     for i,k in enumerate((76,75,76,72)):y=tt(1);add(np.sin(2*np.pi*f(k)*y)*np.exp(-y*4),i*.42,.05)
     y=tt(.6);add(lp(rng.normal(size=len(y)),2500)*(y/.6)**3,turn-.6,.4);y=tt(.35);add(lp(rng.normal(size=len(y)),4000)*np.exp(-y*9),turn,.3)
