@@ -71,3 +71,14 @@
 - Compromiso: el vídeo del 28 dic (18:42) debe ser «Tomás abre la puerta», que se entienda solo, en la misma casa (fondos guardados en kit2).
 - Revisado: 85/85 palabras en la voz elegida, mezcla final transcrita otra vez (todas las frases), fotogramas de todos los planos y hoja del mp4, 40,3 s, 1080x1920, -14 LUFS, pico -2,6 dBTP. La entonación no se escuchó de oído.
 - Técnica: Raphael gratis dio 6 créditos hoy (3 fondos). Whisper de Hugging Face puede limitar la descarga: si alinear.py falla, repetir. El limitador de la mezcla dejaba picos de +3 dBTP tras AAC: se pasa alimiter + loudnorm al final.
+
+## 29 dic: piso-13 y tomas-abre-la-puerta (kit2)
+- Primer día con 2 vídeos. Estilo kit2 (fondos y personajes de Raphael, personajes vivos con puppet, voz Kate - Velvet Midnight Narrator, Eleven v4). Fuentes cifradas: cifrado/ep-piso-13.enc, cifrado/ep-tomas-abre-la-puerta.enc; kit2 actualizado (Lucía, 4 fondos nuevos, utilidades).
+- Corrección probada en los dos (única nueva, hoja «Выводы», 27 dic): en los segundos 0–3 solo planos cerrados de la cara del héroe con la amenaza a la vista, sin plano general.
+  - piso-13: 0–2,2 s Lucía en primer plano y la figura de papá en el espejo detrás; 2,2 s plano nuevo del espejo de cerca. Giro visible en 6,3 s (contraplano: se voltea y el espejo está vacío). Segundo giro en 37,9 s («ya te ESTÁBAMOS esperando»: figuras en todas las puertas del pasillo).
+  - tomas-abre-la-puerta: 0–2 s cara de Tomás en primer plano y la silueta en el vidrio con la cadena; 2 s puerta abierta de cerca con niebla. Huellas mojadas visibles desde 3,8 s; giro dicho en 7,5 s. Segundo giro en 31,3 s (otra cabeza mojada en la almohada). Cumple el anuncio de quien-toca («MAÑANA: Tomás abre la puerta»), con un día de retraso: el 28 dic no se hizo vídeo.
+- Se conserva: amenaza en el primer fotograma, plano nuevo cada 1,5–3 s, pregunta final de una palabra. Sin anuncio al final esta vez.
+- Cola: piso-13 a las 11:42 (TikTok + YouTube), tomas-abre-la-puerta a las 18:42 (solo TikTok). Ciclo de horas d=0 (29 dic). Vídeos terminados hacia las 18:10 Lima: el publicador sacará piso-13 en su siguiente pasada.
+- Revisado: piso-13 92/92 palabras, tomas-abre-la-puerta 83/84 (Whisper oye «la» por «las»), en la mezcla final; fotogramas de todos los planos y hoja de cada mp4; 1080x1920, 42,4 s y 36,7 s, -14 LUFS, pico ≤ -2,4 dBTP, 18 MB y 16 MB. La entonación no se escuchó de oído.
+- Pistas para comentarios: piso-13, el número 7B de su puerta en el piso 13; tomas-abre-la-puerta, las huellas suben pero no bajan.
+- Técnica: Raphael gratis dio 10 créditos (lámina de Lucía + 4 fondos). Fondos nuevos guardados a 768 px para no pasar de 100 MB en kit2.enc. Audio final con final.sh (ver GUIA §8).
