@@ -75,4 +75,4 @@
 ## que-pasa-si-te-tragas-un-chicle (30 dic): notas
 - Prueba de contenido nuevo, por decisión del dueño: dato curioso animado en lugar de terror. Comparar aparte de las historias de miedo.
 - Personaje: un chicle con cara que recorre el cuerpo (mapa del cuerpo y tiempo a la izquierda). Voz: Luisa (ElevenLabs). 61,3 s, 1080x1920, -14 LUFS, etiqueta de IA activada.
-- Revisado: voz transcrita y hojas de fotogramas. TikTok no devolvió id de la publicación.
+- Revisado: voz transcrita y hojas de fotogramas. TikTok: publicado, id 7725094089468923156. YouTube: publicado, id k32shs-NNBg (subida diaria usada).
