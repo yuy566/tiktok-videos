@@ -71,3 +71,8 @@
 - Compromiso: el vídeo del 28 dic (18:42) debe ser «Tomás abre la puerta», que se entienda solo, en la misma casa (fondos guardados en kit2).
 - Revisado: 85/85 palabras en la voz elegida, mezcla final transcrita otra vez (todas las frases), fotogramas de todos los planos y hoja del mp4, 40,3 s, 1080x1920, -14 LUFS, pico -2,6 dBTP. La entonación no se escuchó de oído.
 - Técnica: Raphael gratis dio 6 créditos hoy (3 fondos). Whisper de Hugging Face puede limitar la descarga: si alinear.py falla, repetir. El limitador de la mezcla dejaba picos de +3 dBTP tras AAC: se pasa alimiter + loudnorm al final.
+
+## que-pasa-si-te-tragas-un-chicle (30 dic): notas
+- Prueba de contenido nuevo, por decisión del dueño: dato curioso animado en lugar de terror. Comparar aparte de las historias de miedo.
+- Personaje: un chicle con cara que recorre el cuerpo (mapa del cuerpo y tiempo a la izquierda). Voz: Luisa (ElevenLabs). 61,3 s, 1080x1920, -14 LUFS, etiqueta de IA activada.
+- Revisado: voz transcrita y hojas de fotogramas. TikTok no devolvió id de la publicación.
