@@ -79,5 +79,5 @@
 
 ## mensajes-de-ti-del-futuro (31 dic): notas
 - Prueba de formato: el protagonista es el espectador («tú»). Mensajes de uno mismo desde 10 minutos en el futuro; pregunta final: ¿PUERTA o ESPEJO?
-- Estilo nuevo: escenarios 3D con contorno de tinta y personajes planos (three.js). Primera versión en 2D rechazada por el dueño. 59,2 s, 1080x1920, -14,2 LUFS, etiqueta de IA en TikTok.
+- Estilo nuevo: escenarios 3D con contorno de tinta y personajes planos (three.js). Primera versión en 2D rechazada por el dueño. 59,2 s, 1080x1920, -14,2 LUFS. TikTok: publicado de nuevo sin etiqueta de IA por decisión del dueño (el dueño borró la primera publicación). En adelante, no poner la etiqueta sin preguntarle.
 - YouTube: pendiente por el límite de una subida al día; se intenta después del cambio de día del Pacífico.
