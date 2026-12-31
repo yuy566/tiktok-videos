@@ -81,3 +81,9 @@
 - Prueba de formato: el protagonista es el espectador («tú»). Mensajes de uno mismo desde 10 minutos en el futuro; pregunta final: ¿PUERTA o ESPEJO?
 - Estilo nuevo: escenarios 3D con contorno de tinta y personajes planos (three.js). Primera versión en 2D rechazada por el dueño. 59,2 s, 1080x1920, -14,2 LUFS. TikTok: publicado de nuevo sin etiqueta de IA por decisión del dueño (el dueño borró la primera publicación). En adelante, no poner la etiqueta sin preguntarle.
 - TikTok: id 7725313541250534662. YouTube: publicado el 31 dic, id qTBmeY03O-U (subida diaria usada). 4 h después en TikTok: 151 vistas, 10 me gusta, 1 comentario.
+
+## chicle-no-me-tragues y mensajes-de-ti-detente (31 dic): notas
+- Nuevas versiones pedidas por el dueño para sustituir a que-pasa-si-te-tragas-un-chicle (234 vistas) y mensajes-de-ti-del-futuro (176). Motivo: en las primeras, a los 5 s quedaba el 46 % y el 41 %.
+- Cambio: acción desde el primer fotograma. El chicle se rehízo entero en 3D con contorno de tinta (62,5 s); en mensajes solo cambian los primeros 6 s (57,7 s). -14,2 LUFS.
+- TikTok: enviados las dos 2026-12-31 14:01 UTC, sin etiqueta de IA por decisión del dueño. TikTok no devolvió id. El dueño tiene que borrar las versiones viejas. YouTube: no subidos.
+- Comparar a las 24 h la retención en el segundo 5 con la versión vieja.

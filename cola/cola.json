@@ -41,6 +41,26 @@
    "publicado_youtube": "2026-12-31 08:13 UTC",
    "url_youtube": "https://www.youtube.com/watch?v=qTBmeY03O-U",
    "url_tiktok": "https://www.tiktok.com/@sirpopetik/video/7725313541250534662"
+  },
+  {
+   "slug": "chicle-no-me-tragues",
+   "fecha": "2026-12-31",
+   "tiktok": true,
+   "youtube": false,
+   "caption": "¡No me tragues! 😱 ¿De verdad un chicle se queda 7 años en tu estómago? ¿Tú te has tragado uno: SÍ o NO? ¿Quién llega primero? 🥇🥈🥉 #sabiasque #curiosidades #cuerpohumano #animacion",
+   "estado": "publicado",
+   "publicado_tiktok": "2026-12-31 14:01 UTC",
+   "sustituye_a": "que-pasa-si-te-tragas-un-chicle"
+  },
+  {
+   "slug": "mensajes-de-ti-detente",
+   "fecha": "2026-12-31",
+   "tiktok": true,
+   "youtube": false,
+   "caption": "¡DETENTE! 😳 Este mensaje te acaba de salvar la vida… y lo enviaste TÚ. ¿PUERTA o ESPEJO? ¿Quién llega primero? 🥇🥈🥉 #historiasanimadas #misterio #historias #animacion",
+   "estado": "publicado",
+   "publicado_tiktok": "2026-12-31 14:01 UTC",
+   "sustituye_a": "mensajes-de-ti-del-futuro"
   }
  ]
 }
